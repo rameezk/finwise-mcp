@@ -1,5 +1,12 @@
 # Finwise MCP Server
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.** Finwise now has an official MCP server. Use that instead.
+>
+> Connect your AI assistant to `https://api.finwiseapp.io/mcp`. Setup steps are at [finwiseapp.io/mcp](https://finwiseapp.io/mcp).
+>
+> Compared with this server, it uses OAuth sign-in instead of an API key, covers far more of Finwise (budgets as the app shows them, spending totals, holdings, merchants, tags, recurring transactions and more), and can optionally change data, with undo. It also returns transaction categories and a net worth figure that match the app, which this server does not.
+
 An MCP (Model Context Protocol) server that connects your [Finwise](https://finwiseapp.io) personal finance data to LLMs, enabling natural language queries like:
 
 - "What's my net worth?"
